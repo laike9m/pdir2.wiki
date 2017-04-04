@@ -11,7 +11,7 @@ category-color = bright yellow
 comma-color = bright green
 ```
 
-Currently pdir2 only read values from the **global** section, so just copy-past `[global]` into yours.
+Currently pdir2 only reads values from the **global** section, so just copy-past `[global]` into yours.
 
 On the left is the item you want to change color for. Available fields and their default values are:
 
