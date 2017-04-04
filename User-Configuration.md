@@ -11,4 +11,14 @@ category-color = bright yellow
 comma-color = bright green
 ```
 
-Currently pdir2 only read values from the global section, so just copy-past `[global]` into yours.
+Currently pdir2 only read values from the **global** section, so just copy-past `[global]` into yours.
+
+On the left is the items you want to change color for. Available fields and their default values are:
+
+| available fields | default color |
+|------------------|---------------|
+| category-color   | yellow        |
+| attribute-color  | cyan          |
+| comma-color      | bright black  |
+| doc-color        | bright black  |
+| uniform-color    |               |
