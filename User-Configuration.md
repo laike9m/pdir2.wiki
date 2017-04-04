@@ -24,6 +24,20 @@ On the left is the item you want to change color for. Available fields and their
 | uniform-color    |               |
 
 We support 16 colors:
-`black, bright black, red, bright red, green, bright green, yellow, bright yellow, blue, bright blue, magenta, bright magenta, cyan, bright cyan, white, bright white`
+```
+black, bright black, red, bright red, green, bright green, yellow,
+bright yellow, blue, bright blue, magenta, bright magenta,
+cyan, bright cyan, white, bright white
+```
+![](https://github.com/laike9m/pdir2/raw/master/images/colors.png)
 
-https://en.wikipedia.org/wiki/ANSI_escape_code#Colors
+FYI: https://en.wikipedia.org/wiki/ANSI_escape_code#Colors
+
+## uniform-color
+When `uniform-color` is set, all other settings are suppressed, which means all output use `uniform-color`.
+
+Therefore, to disable coloring, the simplest way is
+```
+[global]
+uniform-color = white
+```
