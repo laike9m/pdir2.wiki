@@ -13,7 +13,7 @@ comma-color = bright green
 
 Currently pdir2 only read values from the **global** section, so just copy-past `[global]` into yours.
 
-On the left is the items you want to change color for. Available fields and their default values are:
+On the left is the item you want to change color for. Available fields and their default values are:
 
 | available fields | default color |
 |------------------|---------------|
@@ -22,3 +22,8 @@ On the left is the items you want to change color for. Available fields and thei
 | comma-color      | bright black  |
 | doc-color        | bright black  |
 | uniform-color    |               |
+
+We support 16 colors:
+`black, bright black, red, bright red, green, bright green, yellow, bright yellow, blue, bright blue, magenta, bright magenta, cyan, bright cyan, white, bright white`
+
+https://en.wikipedia.org/wiki/ANSI_escape_code#Colors
