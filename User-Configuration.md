@@ -44,5 +44,5 @@ When `uniform-color` is set, all other settings are suppressed, which means all 
 Therefore, to disable coloring, the simplest way is
 ```
 [global]
-uniform-color = white
+uniform-color = bright white
 ```
