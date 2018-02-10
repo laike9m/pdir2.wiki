@@ -1,4 +1,4 @@
-Currently, pdir supports the following attribute filters:
+Currently, pdir2 supports the following attribute filters:
 
 `properties`: Find properties/variables defined in the inspected object.
 
