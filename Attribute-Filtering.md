@@ -8,7 +8,7 @@ pdir2 supports several filters:
 
 `own`: Find attributes that are not inherited from parent classes.
 
-These filters can be chained, order does **NOT** affect result. For example, use `pdir(obj).public.own.methods` or `pdir(obj).own.methods.public`, etc to find all public own methods.
+These filters can be chained, order does **NOT** affect result. For example, use `pdir(obj).public.own.methods` or `pdir(obj).own.methods.public` to find all public own methods.
 
 You can call `search()` on the returned results.
 
