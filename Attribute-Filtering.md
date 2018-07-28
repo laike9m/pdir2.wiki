@@ -1,4 +1,4 @@
-Currently, pdir2 supports the following attribute filters:
+pdir2 supports several filters:
 
 `properties`: Find properties/variables defined in the inspected object.
 
@@ -10,7 +10,7 @@ Currently, pdir2 supports the following attribute filters:
 
 These filters can be chained, order does **NOT** affect result. For example, use `pdir(obj).public.own.methods` or `pdir(obj).own.methods.public`, etc to find all public own methods.
 
-You can also call `search()` on the returned results.
+You can call `search()` on the returned results.
 
 Example:
 
@@ -64,6 +64,6 @@ pdir(inst).properties.public.own  # ditto
 pdir(inst).public.own.properties.search('derived_inst')  # 'derived_instance_variable'
 ```
 
-You might wonder, why is `base_instance_variable` shown in result of `own`? Because, there's no way to distinguish between properties that initialized in instance class's `__init__` and parent class's `__init__`(assuming `super()` is called). So we'll just leave as it is.
+You might wonder why `base_instance_variable` is in result of `own`? Because I'm not aware of any way to distinguish between properties initialized in child class's `__init__` and parent class's `__init__`(assuming `super()` is called). So I just leave as it is. If you know a way, please let me know.
 
-Note that these filters are designed for inspecting normal class/instance, they may not work as expected for other things like modules(yeah I know module is also an object). Please only use filters in REPL, **DON'T** rely on them in your program, or you might cry in the future.
+Note that these filters are designed for inspecting normal class/instance, they may not work as expected for other things like modules(yeah I know module is also an object). Please only use filters in REPL, **DON'T** rely on them in your program, or you might regret in the future.
