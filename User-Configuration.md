@@ -49,7 +49,7 @@ uniform-color = bright white
 
 ## Disable color
 
-There's a special configuration called `enable-colorful-output` that allow you to turn off/on color in the output.
+There's a special configuration called `enable-colorful-output` that allows you to turn off/on color in the output.
 
 ```ini
 [global]
@@ -60,9 +60,9 @@ Supported values are:
 
 | value | meaning |
 |------------------|---------------|
-| auto   | using colored output when stdout is a TTY, otherwise not. **This is the default value if not specified.**    |
-| true | always use colored output         |
-| false      | always use non-colored output  |
+| auto   | Use colored output when stdout is a TTY, otherwise not. **This is the default value if not specified.**    |
+| true | Always use colored output         |
+| false      | Always use non-colored output  |
 
 It's recommended to not set it and just use `auto`. You can also use an environment variable `PDIR2_NOCOLOR` to do the same.
 
