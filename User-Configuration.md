@@ -47,7 +47,7 @@ Therefore, to disable coloring, the simplest way is
 uniform-color = bright white
 ```
 
-## Disable color
+## Disable color (new in version 0.3.6)
 
 There's a special configuration called `enable-colorful-output` that allows you to turn off/on color in the output.
 
